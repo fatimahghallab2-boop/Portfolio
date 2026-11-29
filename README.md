@@ -6,6 +6,8 @@ A bilingual (Arabic / English) personal portfolio website built with plain **HTM
 
 🔗 Live Demo](https://fatimahghallab2-boop.github.io/Portfolio/).
 
+![Portfolio preview](assets/images/preview.png)
+
 ---
 
 ## Features
