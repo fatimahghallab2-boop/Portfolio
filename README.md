@@ -83,4 +83,3 @@ The form fields use the names `name`, `email` and `message`, so the EmailJS temp
 
 - GitHub: [fatimahghallab2-boop](https://github.com/fatimahghallab2-boop)
 - LinkedIn: [Fatimah Alghallab](https://www.linkedin.com/in/fatima-alghalab-881a9a381)
-- Email: fatimahghallab2@gmail.com
