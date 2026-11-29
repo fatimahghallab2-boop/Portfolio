@@ -23,7 +23,7 @@ const translations = {
         sendMessage: "Let's Talk!",
         successMessage: "Your message has been sent successfully! ✨",
         errorMessage: "Something went wrong. Please try again.",
-        hello:"Hello I`m",
+        hello:"Hello I'm",
         footerText: "© 2026 Fatimah Alghallab"
     },
     ar:{
