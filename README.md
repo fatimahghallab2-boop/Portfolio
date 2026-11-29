@@ -4,7 +4,7 @@ A bilingual (Arabic / English) personal portfolio website built with plain **HTM
 
 موقع بورتفوليو شخصي ثنائي اللغة (عربي / إنجليزي) مبني بـ HTML و CSS و JavaScript فقط.
 
-🔗 Live Demo](https://fatimahghallab2-boop.github.io/Portfolio/).
+🔗 [Live Demo](https://fatimahghallab2-boop.github.io/Portfolio/)
 
 ![Portfolio preview](assets/images/preview.png)
 
