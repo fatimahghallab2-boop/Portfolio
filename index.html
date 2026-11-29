@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fatimah Portfolio</title>
+    <!-- Links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- IBM Plex Sans Arabic -->
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- nav bar -->
+    <header>
+        <nav>
+            <div>
+                <a class="nav-link" id="name" href="#heroSection" data-lang="name">Fatimah</a>
+            </div>
+            <ul class="navbar">
+                <li class="nav-item">
+                    <a class="nav-link" href="#hero" data-lang="home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about" data-lang="about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#myskills" data-lang="skills">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#myprojects" data-lang="projects">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact" data-lang="contact">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button id="btn-lang">
+                    <i class="fa-solid fa-globe"></i>
+                    <span data-lang="lang_btn">العربية</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!-- hero section -->
+    <section id="hero">
+        <div id="heroSection">
+            <div class="name-box">
+            <h4 data-lang="hello">Hello I'm</h4>
+            <h1 id="dName" data-lang="heroName">Fatimah ALGhallab</h1>
+            </div>
+            <h2 id="work" data-lang="work" >frontend developer</h2>
+            <p id="words" data-lang="words">Designing. Coding. Creating.</p>
+            <div class="linksBtn">
+                <a id="cv" data-lang="myCv" href="assets/cv/Fatimah_Alghallab_CV.pdf" download>
+                    Download CV
+                </a>
+                <a id="contact-Section" data-lang="contactSection" href="#contact">Contact Me</a>
+                <a id="about-Section" data-lang="aboutSection" href="#about">About me</a>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="aboutClass">
+        <div id="aboutDiv">
+            <h1 data-lang="aboutMe" id="aboutme">About Me</h1>
+            <p data-lang="aboutText" id="abouttext" >I'm a Junior Front-End Developer and a Programming and Smart Devices graduate.
+                I enjoy turning ideas into interactive and user-friendly web experiences. 
+                I'm passionate about web development, constantly learning new technologies, 
+                and improving my skills to build creative and meaningful digital experiences.</p>
+        </div>
+        <div class="education">
+            <h3 data-lang="education" id="educationTitle">Education</h3>
+            <ul>
+                <li data-lang="uniName" class="info">Imam Abdulrahman Bin Faisal University</li>
+                <li data-lang="major" class="info">Diploma in Programming and Smart Devices</li>
+                <li data-lang="aboutYear" class="info">2023 - 2025</li>
+            </ul>
+        </div>
+        </div>
+    </section>
+    <!-- skills -->
+    <section id="myskills">
+        <h1 data-lang="skillsTitle">Skills</h1>
+
+        <div class="skills-group">
+            <h3 data-lang="frontendGroup">Front-End</h3>
+            <ul>
+                <li class="skill"> <i class="fa-brands fa-html5"></i> HTML</li>
+                <li class="skill"> <i class="fa-brands fa-css3-alt"></i> CSS</li>
+                <li class="skill"> <i class="fa-brands fa-js"></i> JavaScript</li>
+                <li class="skill"> <i class="fa-brands fa-bootstrap"></i> Bootstrap</li>
+            </ul>
+        </div>
+
+        <div class="skills-group">
+            <h3 data-lang="toolsGroup">Tools</h3>
+            <ul>
+                <li class="skill"> <i class="fa-brands fa-github"></i> GitHub</li>
+                <li class="skill"><i class="fa-solid fa-plug"></i> REST APIs</li>
+                <li class="skill"><i class="fa-solid fa-cloud"></i> Axios</li>
+            </ul>
+        </div>
+
+        <div class="skills-group">
+            <h3 data-lang="learningGroup">Currently Learning</h3>
+            <ul>
+                <li class="skill"> <i class="fa-brands fa-react"></i> React</li>
+            </ul>
+        </div>
+        </section>
+        <!-- projects -->
+    <section id="myprojects">
+        <h1 data-lang="projectsTitle">Projects</h1>
+
+        <div class="container">
+            <div class="allProjects">
+                <img src="assets/images/fg-media.png" alt="FG Media">
+
+                <div class="project-info">
+                    <h3>FG Media</h3>
+                    <h4 data-lang="fgType">Social Media Web Application</h4>
+                    <p data-lang="fgDesc">
+                        A responsive social media web application that allows users to register,
+                        log in, create and manage posts, upload images, and interact through comments.
+                        Built with JavaScript and integrated with REST APIs using Axios.
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="https://fatimahghallab2-boop.github.io/fg-media/" target="_blank">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="https://github.com/fatimahghallab2-boop/fg-media" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="allProjects">
+                <img src="assets/images/velvet-spice.png" alt="Velvet & Spice">
+
+                <div class="project-info">
+                    <h3>Velvet & Spice</h3>
+                    <h4 data-lang="menuType">Velvet & Spice – Restaurant Menu Website</h4>
+                    <p data-lang="menuDesc">
+                        A responsive restaurant menu website featuring dynamic menu cards and category-based filtering.
+                        Designed with a custom visual identity to create an elegant and user-friendly browsing experience.
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="https://fatimahghallab2-boop.github.io/Velvet-And-Spice/" target="_blank">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="https://github.com/fatimahghallab2-boop/Velvet-And-Spice" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="allProjects">
+                <img src="assets/images/expense-tracker.png" alt="Expense Tracker">
+
+                <div class="project-info">
+                    <h3>Expense Tracker</h3>
+                    <h4 data-lang="trackerType">Expense Tracker – Expense Management App</h4>
+                    <p data-lang="trackerDesc">
+                        A responsive expense tracking application that allows users to add and manage expenses,
+                        calculate totals, and organize spending. Built using JavaScript with LocalStorage to save data.
+                    </p>
+                </div>
+                <div class="project-links">
+                    <a href="https://fatimahghallab2-boop.github.io/expense-tracker/" target="_blank">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                    <a href="https://github.com/fatimahghallab2-boop/expense-tracker" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- contact section -->
+        <section id="contact">
+            <h2 data-lang="contactTitle">Let's Create Something Together</h2>
+            <p data-lang="contactDesc">Every great idea starts with a conversation. Let's turn yours into something meaningful!</p>
+            <form id="contact-form">
+                <label for="fullName" data-lang="fullName">Full Name</label>
+                <input type="text" id="fullName" name="name" required>
+                <label for="email" data-lang="emailAddress">Email Address</label>
+                <input type="email" id="email" name="email"  required>
+                <label for="message" data-lang="yourMessage">Your Message</label>
+                <textarea id="message" name="message" required></textarea>
+                <button type="submit" id="submitBtn" data-lang="sendMessage">Let's Talk!</button>
+            </form>
+            <p id="form-message"></p>
+            <div class="contact-icons">
+                <a href="https://github.com/fatimahghallab2-boop" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/fatima-alghalab-881a9a381." target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:your-email@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </section>
+        <!-- footer -->
+         <footer>
+            <p data-lang="footerText">© 2026 Fatimah Alghallab</p>
+         </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    <script>
+    emailjs.init({
+        publicKey: "eCzKZalYCOlHyg5Sj"
+    });
+</script>
+    <script src="script.js"></script>
+</body>
+</html>
