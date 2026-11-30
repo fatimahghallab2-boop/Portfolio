@@ -2,7 +2,7 @@ const translations = {
     en:{
         name:"Fatimah",home:"Home",about:"About",skills:"Skills",projects:"Projects",
         contact:"Contact",lang_btn: "العربية",
-        heroName:"Fatimah ALGhallab", work:"frontend developer", words:"Designing. Coding. Creating.", myCv:"Download CV", contactSection:"Contact Me", aboutSection:"About me",
+        heroName:"Fatimah ALGhallab", work:"Front-End Developer", words:"Designing. Coding. Creating.", myCv:"Download CV", contactSection:"Contact Me", aboutSection:"About me",
         aboutMe:"About Me",aboutText: `I'm a Junior Front-End Developer and a Programming and Smart Devices graduate.
             I enjoy turning ideas into interactive and user-friendly web experiences.
             I'm passionate about web development, constantly learning new technologies,
